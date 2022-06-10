@@ -3,7 +3,6 @@ Welcome to the learngit wiki!
 ## 测试
 - test
 
-![](https://github.com/JenUp/pictures/blob/8add0dd94036c8544c8f2eaaa4a230ae034a2ac0/blob.png)
 
 > 2022年6月10日 
 
@@ -44,9 +43,7 @@ ps aux|grep java
 | USER | PID | %CPU |  %MEM | VSZ  | RSS  | TTY  | STAT  | START  | TIME  | COMMAND |
 | ---- | --- | ---- | ----- | ---- | ---- | ---- | ----- | ------ | ----- | ------- |
 
- 
-
-![](https://tcs.teambition.net/storage/312i74d580cfd825227393a9ff8421549ae9?Signature=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJBcHBJRCI6IjU5Mzc3MGZmODM5NjMyMDAyZTAzNThmMSIsIl9hcHBJZCI6IjU5Mzc3MGZmODM5NjMyMDAyZTAzNThmMSIsIl9vcmdhbml6YXRpb25JZCI6IiIsImV4cCI6MTY1NTQzNTg0OCwiaWF0IjoxNjU0ODMxMDQ4LCJyZXNvdXJjZSI6Ii9zdG9yYWdlLzMxMmk3NGQ1ODBjZmQ4MjUyMjczOTNhOWZmODQyMTU0OWFlOSJ9.xd9hxPjILJAjs5g3orIsB72DngIZ2EJUuAbkImjxci8&download=blob.png "")
+![](https://github.com/JenUp/pictures/blob/8add0dd94036c8544c8f2eaaa4a230ae034a2ac0/blob.png)
 
 | 格式      | 含义                                                                                                                                                                                                                      | 例如  |
 | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
